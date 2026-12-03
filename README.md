@@ -11,7 +11,7 @@ Open to graduate roles, paid internships, and PhD positions across Switzerland &
 
 #### Verified Mathematical Research (Sole-Author Preprints & ETH Thesis)
 - 🔒 **[hj-certificates](https://github.com/ysmouhib/hj-certificates)** — Exact symmetry reduction ($4.39 \times 10^{12}$ lines $\to$ 1,771 constraints on 253 variables), SAT encoders, 119 MB `drat-trim` refutation, and stdlib-only Python verifiers for [arXiv:2606.22155](https://arxiv.org/abs/2606.22155) ([Zenodo](https://doi.org/10.5281/zenodo.21537624)).
-- 📐 **[hj-vdw-reproducibility](https://github.com/ysmouhib/hj-vdw-reproducibility)** — Generalized power-residue certificates for 18 new record lower bounds ([arXiv:2611.22205](https://arxiv.org/abs/2611.22205), [Zenodo](https://doi.org/10.5281/zenodo.24297574)), plus ongoing Lean 4.35.0 formalizations and certificate auditors.
+- 📐 **[hj-vdw-reproducibility](https://github.com/ysmouhib/hj-vdw-reproducibility)** — Companion certificates, standalone zero-float verifiers, and 17-module pure-kernel Lean 4.35.0 suite for [arXiv:2612.00469](https://arxiv.org/abs/2612.00469) (`HJ(3,3) ≤ 571`, `HJ(4,2) ≤ 134 → 91`, `HJ_sym(4,2) ≤ 48 → 37`, `κ(3,3) ≤ 137`) and [arXiv:2611.22205](https://arxiv.org/abs/2611.22205) (18 lower bounds + nonic blow-ups to `HJ(18,9) ≥ 1.12 × 10²⁴`) ([Zenodo Concept DOI](https://doi.org/10.5281/zenodo.24297573)).
 - 🧊 **[hales-jewett-explorer](https://ysmouhib.github.io/hales-jewett-explorer/)** ([source](https://github.com/ysmouhib/hales-jewett-explorer)) — Interactive browser studio visualizing hypercubes, simplex reductions, and live certificate verification.
 
 #### Selected Exploratory Prototypes
