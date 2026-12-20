@@ -1,6 +1,6 @@
 ### Younes Mouhib
 
-**Mathematician — MSc ETH Zürich (5.21/6 · Thesis 6.00/6) · BSc EPFL · École 42 Zürich**
+**Mathematician — MSc ETH Zürich (5.21/6 · Thesis 6.00/6) · BSc EPFL · École 42 Zürich (Piscine 93/100)**
 
 Combinatorial & integer optimization, graph algorithms, probability, and independently verified computation.  
 Open to graduate roles, paid internships, and PhD positions across Switzerland & Europe (French citizen — EU/EFTA, no visa sponsorship required).
